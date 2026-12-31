@@ -1,13 +1,13 @@
 <div align="center">
 
-<img src="../assets/logo.svg" alt="Claude Warm テーマロゴ" width="76" height="76" />
+<img src="../assets/logo.svg" alt="Warm Parchment テーマロゴ" width="76" height="76" />
 
-# Claude Warm テーマ · Antigravity デスクトップ版
+# Warm Parchment · Claude 風 Antigravity テーマ
 
 **Claude デスクトップのような温かみのある紙面デザインを Google Antigravity に。**  
 **ウォームパーチメント（ライト）** と **ウォームチャコール（ダーク）** のペアテーマ。極薄ボーダーのマットな階層表現と WCAG AA 準拠のシンタックスハイライトを備えています。
 
-[![Version](https://img.shields.io/badge/version-1.1.0-B45637?style=flat-square)](https://github.com/RanchoGao/antigravity-claude-theme/releases)
+[![Version](https://img.shields.io/badge/version-1.2.0-B45637?style=flat-square)](https://github.com/RanchoGao/antigravity-claude-theme/releases)
 [![Modes](https://img.shields.io/badge/modes-Light%20%2B%20Dark-252422?style=flat-square)](#カラーシステム)
 [![Contrast](https://img.shields.io/badge/contrast-WCAG%20AA-356E4F?style=flat-square)](#カラーシステム)
 [![License](https://img.shields.io/badge/license-MIT-6E6459?style=flat-square)](../LICENSE)
@@ -26,7 +26,7 @@
 
 - **目に優しい紙面トーン**：まぶしい純白や重すぎる真っ黒を避け、柔らかな羊皮紙トーン（`#F6F3EB`）と落ち着いた暖色チャコール（`#252422`）で長時間の作業でも疲れにくい設計です。
 - **ボーダーレスな階層美**：枠線の透過率を 6%〜8.6% に抑え、硬い罫線ではなく面同士の繊細な明度差でサイドバー・チャット領域・入力欄を自然に分離します。
-- **ライト / ダーク自動切替対応**：両モードで共通のプリセット名 **`Claude Warm`** を登録しているため、OS やアプリの外観モードに合わせて自動で切り替わります。
+- **ライト / ダーク自動切替対応**：両モードで共通のプリセット名 **`Warm Parchment`** を登録しているため、OS やアプリの外観モードに合わせて自動で切り替わります。
 - **低彩度ウォーム・シンタックスハイライト**：18 種類の Prism トークンを独自調整。本文の邪魔をせず高い可読性を確保し、主要テキストはすべて **WCAG AA** 基準をクリアしています（ライト `12.43:1` / ダーク `11.74:1`）。
 - **ミニマルで純粋な作業空間**：壁紙や余計な装飾を省いたソリッド構成。高コントラスト設定（Strong contrast）用の `*Strong` トークンも同梱しています。
 
@@ -39,7 +39,7 @@
 以下のプロンプトを **Antigravity デスクトップ** のチャット欄に貼り付けてください：
 
 ```text
-https://github.com/RanchoGao/antigravity-claude-theme をグローバルプラグインディレクトリ（~/.gemini/config/plugins/antigravity-claude-theme）にクローンして、読み込みを確認したうえで Claude Warm テーマの適用リンクを教えてください。
+https://github.com/RanchoGao/antigravity-claude-theme をグローバルプラグインディレクトリ（~/.gemini/config/plugins/warm-parchment-theme）にクローンして、読み込みを確認したうえで Warm Parchment テーマの適用リンクを教えてください。
 ```
 
 ### 方法 2：ターミナルから 1 行で導入
@@ -47,33 +47,33 @@ https://github.com/RanchoGao/antigravity-claude-theme をグローバルプラ�
 **macOS / Linux:**
 
 ```bash
-git clone https://github.com/RanchoGao/antigravity-claude-theme.git ~/.gemini/config/plugins/antigravity-claude-theme
+git clone https://github.com/RanchoGao/antigravity-claude-theme.git ~/.gemini/config/plugins/warm-parchment-theme
 ```
 
 **Windows (PowerShell):**
 
 ```powershell
-git clone https://github.com/RanchoGao/antigravity-claude-theme.git "$env:USERPROFILE\.gemini\config\plugins\antigravity-claude-theme"
+git clone https://github.com/RanchoGao/antigravity-claude-theme.git "$env:USERPROFILE\.gemini\config\plugins\warm-parchment-theme"
 ```
 
 ### 方法 3：公式 `agy` CLI を使う
 
 ```bash
-git clone https://github.com/RanchoGao/antigravity-claude-theme.git /tmp/antigravity-claude-theme
-agy plugin install /tmp/antigravity-claude-theme
+git clone https://github.com/RanchoGao/antigravity-claude-theme.git /tmp/warm-parchment-theme
+agy plugin install /tmp/warm-parchment-theme
 ```
 
 ### 方法 4：ZIP を手動配置（Git 不要）
 
 1. [Releases](https://github.com/RanchoGao/antigravity-claude-theme/releases) から最新の ZIP をダウンロードします。
-2. `~/.gemini/config/plugins/antigravity-claude-theme/`（Windows の場合は `%USERPROFILE%\.gemini\config\plugins\antigravity-claude-theme\`）に展開します。
+2. `~/.gemini/config/plugins/warm-parchment-theme/`（Windows の場合は `%USERPROFILE%\.gemini\config\plugins\warm-parchment-theme\`）に展開します。
 
 ---
 
 ## 適用手順
 
 1. **Antigravity デスクトップ** を開きます（すぐ表示されない場合は再読み込みまたは再起動してください）。
-2. **Plugins > Installed > Claude Warm Theme** を開き、**Themes** カードの **Apply** をクリックします（または **Settings > Appearance > Preset** から **`Claude Warm`** を選択）。
+2. **Plugins > Installed > Warm Parchment** を開き、**Themes** カードの **Apply** をクリックします（または **Settings > Appearance > Preset** から **`Warm Parchment`** を選択）。
 3. いつでも **Settings > Appearance > Preset** から **`Default`** に戻せます。
 
 ---

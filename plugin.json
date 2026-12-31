@@ -1,13 +1,35 @@
 {
-  "name": "antigravity-claude-theme",
-  "displayName": "Claude Warm Theme",
-  "version": "1.1.0",
-  "description": "Claude-inspired warm parchment (Light) & warm charcoal (Dark) UI theme for Google Antigravity Desktop with borderless matte hierarchy and WCAG AA verified syntax highlighting.",
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "warm-parchment-theme",
+  "displayName": "Warm Parchment",
+  "version": "1.2.0",
+  "description": "Warm parchment (Light) & warm charcoal (Dark) paired UI themes for Antigravity Desktop with borderless matte hierarchy and WCAG AA syntax colors.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Show me how to apply the Warm Parchment Light and Dark themes in Antigravity Desktop",
+    "What Appearance settings (font, font size, conversation width) pair best with Warm Parchment?",
+    "Help me customize a slightly brighter or higher-contrast variant of Warm Parchment"
+  ],
   "author": {
     "name": "RanchoGao",
+    "email": "eurekagao8@gmail.com",
     "url": "https://github.com/RanchoGao"
   },
   "homepage": "https://github.com/RanchoGao/antigravity-claude-theme",
   "repository": "https://github.com/RanchoGao/antigravity-claude-theme",
-  "logo": "assets/logo.svg"
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "ui-theme",
+    "warm",
+    "parchment",
+    "charcoal",
+    "light",
+    "dark",
+    "minimalist",
+    "editorial",
+    "terracotta",
+    "syntax-highlighting",
+    "wcag-aa"
+  ]
 }

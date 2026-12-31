@@ -1,13 +1,13 @@
 <div align="center">
 
-<img src="assets/logo.svg" alt="Claude Warm Theme Logo" width="76" height="76" />
+<img src="assets/logo.svg" alt="Warm Parchment Theme Logo" width="76" height="76" />
 
-# Claude Warm Theme for Antigravity
+# Warm Parchment — Claude-Style Theme for Antigravity
 
 **Bring Claude Desktop's calm, warm paper aesthetic to Google Antigravity Desktop.**  
 Paired **Warm Parchment (Light)** & **Warm Charcoal (Dark)** UI themes with borderless matte hierarchy and WCAG AA verified syntax highlighting.
 
-[![Version](https://img.shields.io/badge/version-1.1.0-B45637?style=flat-square)](https://github.com/RanchoGao/antigravity-claude-theme/releases)
+[![Version](https://img.shields.io/badge/version-1.2.0-B45637?style=flat-square)](https://github.com/RanchoGao/antigravity-claude-theme/releases)
 [![Modes](https://img.shields.io/badge/modes-Light%20%2B%20Dark-252422?style=flat-square)](#color-system)
 [![Contrast](https://img.shields.io/badge/contrast-WCAG%20AA-356E4F?style=flat-square)](#color-system)
 [![License](https://img.shields.io/badge/license-MIT-6E6459?style=flat-square)](LICENSE)
@@ -22,11 +22,11 @@ Paired **Warm Parchment (Light)** & **Warm Charcoal (Dark)** UI themes with bord
 
 ---
 
-## Why Claude Warm?
+## Why Warm Parchment?
 
 - **Paper-like Warmth, Zero Glare** — Replaces stark white and harsh true-black with warm parchment (`#F6F3EB`) and matte charcoal (`#252422`), reducing eye fatigue across long agent sessions.
 - **Borderless Matte Hierarchy** — Uses ultra-subtle 6%–8.6% hairline borders so panels and composer cards separate by quiet tonal depth rather than noisy lines.
-- **Paired Light & Dark Auto-Switch** — Both themes share the single preset label `Claude Warm`, automatically matching your system or app appearance mode.
+- **Paired Light & Dark Auto-Switch** — Both themes share the single preset label `Warm Parchment`, automatically matching your system or app appearance mode.
 - **Low-Saturation Warm Syntax Highlighting** — Custom 18-token Prism palette tuned for readability without overpowering prose; all primary pairings pass **WCAG AA** (`12.43:1` Light / `11.74:1` Dark body contrast).
 - **Pure Minimalism** — Zero wallpapers or visual clutter; optional `*Strong` high-contrast tokens are included if you enable Strong Contrast in settings.
 
@@ -39,7 +39,7 @@ Paired **Warm Parchment (Light)** & **Warm Charcoal (Dark)** UI themes with bord
 Copy and paste this prompt directly into **Antigravity Desktop**:
 
 ```text
-Clone https://github.com/RanchoGao/antigravity-claude-theme into my global Antigravity plugins folder (~/.gemini/config/plugins/antigravity-claude-theme), verify it loads, and give me the link to apply the Claude Warm theme.
+Clone https://github.com/RanchoGao/antigravity-claude-theme into my global Antigravity plugins folder (~/.gemini/config/plugins/warm-parchment-theme), verify it loads, and give me the link to apply the Warm Parchment theme.
 ```
 
 ### Option 2: One-Line Terminal Install (macOS / Linux / Windows)
@@ -47,33 +47,33 @@ Clone https://github.com/RanchoGao/antigravity-claude-theme into my global Antig
 **macOS / Linux:**
 
 ```bash
-git clone https://github.com/RanchoGao/antigravity-claude-theme.git ~/.gemini/config/plugins/antigravity-claude-theme
+git clone https://github.com/RanchoGao/antigravity-claude-theme.git ~/.gemini/config/plugins/warm-parchment-theme
 ```
 
 **Windows (PowerShell):**
 
 ```powershell
-git clone https://github.com/RanchoGao/antigravity-claude-theme.git "$env:USERPROFILE\.gemini\config\plugins\antigravity-claude-theme"
+git clone https://github.com/RanchoGao/antigravity-claude-theme.git "$env:USERPROFILE\.gemini\config\plugins\warm-parchment-theme"
 ```
 
 ### Option 3: Install via Official `agy` CLI
 
 ```bash
-git clone https://github.com/RanchoGao/antigravity-claude-theme.git /tmp/antigravity-claude-theme
-agy plugin install /tmp/antigravity-claude-theme
+git clone https://github.com/RanchoGao/antigravity-claude-theme.git /tmp/warm-parchment-theme
+agy plugin install /tmp/warm-parchment-theme
 ```
 
 ### Option 4: Manual Download (No Git Needed)
 
 1. Download the latest ZIP from [Releases](https://github.com/RanchoGao/antigravity-claude-theme/releases).
-2. Extract it into `~/.gemini/config/plugins/antigravity-claude-theme/` (Windows: `%USERPROFILE%\.gemini\config\plugins\antigravity-claude-theme\`).
+2. Extract it into `~/.gemini/config/plugins/warm-parchment-theme/` (Windows: `%USERPROFILE%\.gemini\config\plugins\warm-parchment-theme\`).
 
 ---
 
 ## How to Apply
 
 1. Open **Antigravity Desktop** (refresh or restart once if the new plugin does not appear immediately).
-2. Go to **Plugins > Installed > Claude Warm Theme** and click **Apply** under **Themes** — or go directly to **Settings > Appearance > Preset** and choose **`Claude Warm`**.
+2. Go to **Plugins > Installed > Warm Parchment** and click **Apply** under **Themes** — or go directly to **Settings > Appearance > Preset** and choose **`Warm Parchment`**.
 3. You can switch back to **`Default`** anytime under **Settings > Appearance > Preset**.
 
 ---

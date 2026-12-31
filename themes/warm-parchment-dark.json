@@ -1,6 +1,6 @@
 {
-  "id": "claude-dark",
-  "label": "Claude Warm",
+  "id": "warm-parchment-dark",
+  "label": "Warm Parchment",
   "mode": "dark",
   "seeds": {
     "background": "#252422",
