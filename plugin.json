@@ -1,0 +1,13 @@
+{
+  "name": "antigravity-claude-theme",
+  "displayName": "Claude Warm Theme",
+  "version": "1.1.0",
+  "description": "Claude-inspired warm parchment (Light) & warm charcoal (Dark) UI theme for Google Antigravity Desktop with borderless matte hierarchy and WCAG AA verified syntax highlighting.",
+  "author": {
+    "name": "RanchoGao",
+    "url": "https://github.com/RanchoGao"
+  },
+  "homepage": "https://github.com/RanchoGao/antigravity-claude-theme",
+  "repository": "https://github.com/RanchoGao/antigravity-claude-theme",
+  "logo": "assets/logo.svg"
+}

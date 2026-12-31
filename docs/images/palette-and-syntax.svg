@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 420" width="1280" height="420">
+  <rect x="0" y="0" width="1280" height="420" rx="20" fill="#171614"/>
+  <rect x="0.5" y="0.5" width="1279" height="419" rx="19.5" fill="none" stroke="#ECE9E0" stroke-opacity="0.09"/>
+
+  <g font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <!-- Row 1: Light Mode Palette -->
+    <text x="40" y="46" fill="#ECE9E0" font-size="15" font-weight="600">Light · Warm Parchment</text>
+    <text x="230" y="46" fill="#968F83" font-size="12">Body Contrast 12.43:1 · Primary Button 4.78:1 · 6–8.6% Hairline Borders</text>
+
+    <!-- Swatches Light: 8 cards, x starts at 40, width 140, gap 12 -->
+    <g transform="translate(40, 62)">
+      <rect x="0" y="0" width="140" height="120" rx="12" fill="#21201D" stroke="#ECE9E0" stroke-opacity="0.08"/>
+      <rect x="10" y="10" width="120" height="62" rx="8" fill="#F6F3EB"/>
+      <text x="14" y="92" fill="#E3E0D6" font-size="12" font-weight="500">Canvas</text>
+      <text x="14" y="109" fill="#968F83" font-size="11" font-family="'SFMono-Regular', Consolas, monospace">#F6F3EB</text>
+    </g>
+    <g transform="translate(192, 62)">
+      <rect x="0" y="0" width="140" height="120" rx="12" fill="#21201D" stroke="#ECE9E0" stroke-opacity="0.08"/>
+      <rect x="10" y="10" width="120" height="62" rx="8" fill="#ECE8DC"/>
+      <text x="14" y="92" fill="#E3E0D6" font-size="12" font-weight="500">Sidebar</text>
+      <text x="14" y="109" fill="#968F83" font-size="11" font-family="'SFMono-Regular', Consolas, monospace">#ECE8DC</text>
+    </g>
+    <g transform="translate(344, 62)">
+      <rect x="0" y="0" width="140" height="120" rx="12" fill="#21201D" stroke="#ECE9E0" stroke-opacity="0.08"/>
+      <rect x="10" y="10" width="120" height="62" rx="8" fill="#EFECE1"/>
+      <text x="14" y="92" fill="#E3E0D6" font-size="12" font-weight="500">Card / Input</text>
+      <text x="14" y="109" fill="#968F83" font-size="11" font-family="'SFMono-Regular', Consolas, monospace">#EFECE1</text>
+    </g>
+    <g transform="translate(496, 62)">
+      <rect x="0" y="0" width="140" height="120" rx="12" fill="#21201D" stroke="#ECE9E0" stroke-opacity="0.08"/>
+      <rect x="10" y="10" width="120" height="62" rx="8" fill="#322C26"/>
+      <text x="14" y="92" fill="#E3E0D6" font-size="12" font-weight="500">Ink Text</text>
+      <text x="14" y="109" fill="#968F83" font-size="11" font-family="'SFMono-Regular', Consolas, monospace">#322C26</text>
+    </g>
+    <g transform="translate(648, 62)">
+      <rect x="0" y="0" width="140" height="120" rx="12" fill="#21201D" stroke="#ECE9E0" stroke-opacity="0.08"/>
+      <rect x="10" y="10" width="120" height="62" rx="8" fill="#B45637"/>
+      <text x="14" y="92" fill="#E3E0D6" font-size="12" font-weight="500">Terracotta</text>
+      <text x="14" y="109" fill="#968F83" font-size="11" font-family="'SFMono-Regular', Consolas, monospace">#B45637</text>
+    </g>
+    <g transform="translate(800, 62)">
+      <rect x="0" y="0" width="140" height="120" rx="12" fill="#21201D" stroke="#ECE9E0" stroke-opacity="0.08"/>
+      <rect x="10" y="10" width="120" height="62" rx="8" fill="#99482C"/>
+      <text x="14" y="92" fill="#E3E0D6" font-size="12" font-weight="500">Inline Code</text>
+      <text x="14" y="109" fill="#968F83" font-size="11" font-family="'SFMono-Regular', Consolas, monospace">#99482C</text>
+    </g>
+    <g transform="translate(952, 62)">
+      <rect x="0" y="0" width="140" height="120" rx="12" fill="#21201D" stroke="#ECE9E0" stroke-opacity="0.08"/>
+      <rect x="10" y="10" width="120" height="62" rx="8" fill="#356E4F"/>
+      <text x="14" y="92" fill="#E3E0D6" font-size="12" font-weight="500">Success</text>
+      <text x="14" y="109" fill="#968F83" font-size="11" font-family="'SFMono-Regular', Consolas, monospace">#356E4F</text>
+    </g>
+    <g transform="translate(1104, 62)">
+      <rect x="0" y="0" width="136" height="120" rx="12" fill="#21201D" stroke="#ECE9E0" stroke-opacity="0.08"/>
+      <rect x="10" y="10" width="116" height="62" rx="8" fill="#B0423C"/>
+      <text x="14" y="92" fill="#E3E0D6" font-size="12" font-weight="500">Error</text>
+      <text x="14" y="109" fill="#968F83" font-size="11" font-family="'SFMono-Regular', Consolas, monospace">#B0423C</text>
+    </g>
+
+    <!-- Row 2: Dark Mode Palette -->
+    <text x="40" y="242" fill="#ECE9E0" font-size="15" font-weight="600">Dark · Warm Charcoal</text>
+    <text x="216" y="242" fill="#968F83" font-size="12">Body Contrast 11.74:1 · Primary Button 5.45:1 · 6–8% Hairline Borders</text>
+
+    <g transform="translate(40, 258)">
+      <rect x="0" y="0" width="140" height="120" rx="12" fill="#21201D" stroke="#ECE9E0" stroke-opacity="0.08"/>
+      <rect x="10" y="10" width="120" height="62" rx="8" fill="#252422" stroke="#ECE9E0" stroke-opacity="0.14"/>
+      <text x="14" y="92" fill="#E3E0D6" font-size="12" font-weight="500">Canvas</text>
+      <text x="14" y="109" fill="#968F83" font-size="11" font-family="'SFMono-Regular', Consolas, monospace">#252422</text>
+    </g>
+    <g transform="translate(192, 258)">
+      <rect x="0" y="0" width="140" height="120" rx="12" fill="#21201D" stroke="#ECE9E0" stroke-opacity="0.08"/>
+      <rect x="10" y="10" width="120" height="62" rx="8" fill="#1E1D1B" stroke="#ECE9E0" stroke-opacity="0.14"/>
+      <text x="14" y="92" fill="#E3E0D6" font-size="12" font-weight="500">Sidebar</text>
+      <text x="14" y="109" fill="#968F83" font-size="11" font-family="'SFMono-Regular', Consolas, monospace">#1E1D1B</text>
+    </g>
+    <g transform="translate(344, 258)">
+      <rect x="0" y="0" width="140" height="120" rx="12" fill="#21201D" stroke="#ECE9E0" stroke-opacity="0.08"/>
+      <rect x="10" y="10" width="120" height="62" rx="8" fill="#2F2E2B" stroke="#ECE9E0" stroke-opacity="0.14"/>
+      <text x="14" y="92" fill="#E3E0D6" font-size="12" font-weight="500">Card / Input</text>
+      <text x="14" y="109" fill="#968F83" font-size="11" font-family="'SFMono-Regular', Consolas, monospace">#2F2E2B</text>
+    </g>
+    <g transform="translate(496, 258)">
+      <rect x="0" y="0" width="140" height="120" rx="12" fill="#21201D" stroke="#ECE9E0" stroke-opacity="0.08"/>
+      <rect x="10" y="10" width="120" height="62" rx="8" fill="#E3E0D6"/>
+      <text x="14" y="92" fill="#E3E0D6" font-size="12" font-weight="500">Matte Ivory</text>
+      <text x="14" y="109" fill="#968F83" font-size="11" font-family="'SFMono-Regular', Consolas, monospace">#E3E0D6</text>
+    </g>
+    <g transform="translate(648, 258)">
+      <rect x="0" y="0" width="140" height="120" rx="12" fill="#21201D" stroke="#ECE9E0" stroke-opacity="0.08"/>
+      <rect x="10" y="10" width="120" height="62" rx="8" fill="#D67555"/>
+      <text x="14" y="92" fill="#E3E0D6" font-size="12" font-weight="500">Terracotta</text>
+      <text x="14" y="109" fill="#968F83" font-size="11" font-family="'SFMono-Regular', Consolas, monospace">#D67555</text>
+    </g>
+    <g transform="translate(800, 258)">
+      <rect x="0" y="0" width="140" height="120" rx="12" fill="#21201D" stroke="#ECE9E0" stroke-opacity="0.08"/>
+      <rect x="10" y="10" width="120" height="62" rx="8" fill="#DF9A7E"/>
+      <text x="14" y="92" fill="#E3E0D6" font-size="12" font-weight="500">Inline Code</text>
+      <text x="14" y="109" fill="#968F83" font-size="11" font-family="'SFMono-Regular', Consolas, monospace">#DF9A7E</text>
+    </g>
+    <g transform="translate(952, 258)">
+      <rect x="0" y="0" width="140" height="120" rx="12" fill="#21201D" stroke="#ECE9E0" stroke-opacity="0.08"/>
+      <rect x="10" y="10" width="120" height="62" rx="8" fill="#78B38E"/>
+      <text x="14" y="92" fill="#E3E0D6" font-size="12" font-weight="500">Success</text>
+      <text x="14" y="109" fill="#968F83" font-size="11" font-family="'SFMono-Regular', Consolas, monospace">#78B38E</text>
+    </g>
+    <g transform="translate(1104, 258)">
+      <rect x="0" y="0" width="136" height="120" rx="12" fill="#21201D" stroke="#ECE9E0" stroke-opacity="0.08"/>
+      <rect x="10" y="10" width="116" height="62" rx="8" fill="#DC7870"/>
+      <text x="14" y="92" fill="#E3E0D6" font-size="12" font-weight="500">Error</text>
+      <text x="14" y="109" fill="#968F83" font-size="11" font-family="'SFMono-Regular', Consolas, monospace">#DC7870</text>
+    </g>
+  </g>
+</svg>
